@@ -1,56 +1,57 @@
-# 👋 Hi! I'm Pedro — a developer passionate about solving problems with code.
-**Software Engineer | IT Technician | AI Solutions Creator**
+<div align="center">
 
-* 📧 pedroboezziorodrigues@proton.me
-* 📱 (55) 99175-6487
-* 🌍 Social Media:
-* Instagram: [@eng_pedrorodrigues](https://instagram.com/eng_pedrorodrigues)
+# Olá, eu sou o Pedro Boezzio 👋
 
-📍 **Available for new opportunities**
-## About Me
+### Front End Developer | Angular · Node.js · Python | AI Engineering
 
-I have a degree in Software Engineering and a degree in IT, with an innovative and creative profile. I believe that every challenge is a chance to find a new approach — always seeking efficiency and impactful solutions. I have experience in both development and technical and audiovisual support.
-## 🛠️ Technical Skills
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/opedrorodrigues)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedroboezziorodrigues@gmail.com)
 
-| Area | Technologies / Tools |
-|-----------------|---------------------------------------------------------|
-| **Front-End** | HTML, CSS, JavaScript |
-| **Back-End** | C# |
-| **Database** | SQL (basic) |
-| **Artificial Intelligence** | Implementation and use of AI tools |
-| **Design** | Figma, VSCODE, WINDSURF |
-| **Audiovisual** | Editing with popular industry software |
-| **Other** | Technical support, networking, equipment assembly and maintenance |
-## 🧭 Availability
+</div>
 
-- ✅ **Remote (any location)**
-- ✅ **In-Person (only in Santa Maria - RS)**
-
-## 🎓 Education
-
-- **Software Engineering** – Estácio de Sá Distance Learning
-*2020 – 2024*
-
-- **Computer Technician** – UFSM Polytechnic *(ongoing)*
-
-- **High School** – Adventist College
-*Completed in 2018*
-
-- **English Course** – Federal University of Santa Maria (For Skills 1 and 2)
-*Completed in 2023*
 ---
 
-## 💼 Professional Experience
+### 👨‍💻 Sobre mim
 
-### IT Support – Franciscan Association of Healthcare
-**Young Apprentice (2021 – 2023)**
-- Technical support for users
-- Operating system maintenance
-- Equipment assembly and repairs
+- 🎓 Formado em **Engenharia de Software**
+- 📚 Cursando **Técnico em Informática** na UFSM
+- 🤖 Pós-graduando em **Engenharia de IA Aplicada** (UNIPDS · Erick Wendel)
+- 💼 5+ anos de experiência na **SEFAS** e atuando como **Freelancer**
+- ❤️ Fanático por **Angular** e apaixonado por desenvolvimento web
+- 🌱 Autodidata — aprendo rápido e estou sempre evoluindo
+- 📍 Santa Maria, RS — Brasil
 
-### Self-Employed – IT Technician
-- Computer assembly
-- System installation and configuration
-- Remote and in-person support
+---
 
----		
+### 🛠️ Tecnologias & Ferramentas
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+![Pedro's GitHub Stats](https://github-readme-stats.vercel.app/api?username=DevGHZ&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DevGHZ&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*"Construindo soluções web inteligentes, uma linha de código por vez."*
+
+</div>
