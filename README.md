@@ -16,7 +16,7 @@
 - 🎓 Formado em **Engenharia de Software**
 - 📚 Cursando **Técnico em Informática** na UFSM
 - 🤖 Pós-graduando em **Engenharia de IA Aplicada** (UNIPDS · Erick Wendel)
-- 💼 5+ anos de experiência na **SEFAS** e atuando como **Freelancer**
+- 💼 1+ anos de experiência na **SEFAS**  como jovem aprendiz
 - ❤️ Fanático por **Angular** e apaixonado por desenvolvimento web
 - 🌱 Autodidata — aprendo rápido e estou sempre evoluindo
 - 📍 Santa Maria, RS — Brasil
